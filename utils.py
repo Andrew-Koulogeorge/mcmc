@@ -1,5 +1,6 @@
 """
 @author Andrew Koulogeorge
+MCMC methods for Ising Models
 """
 import numpy as np
 import math
